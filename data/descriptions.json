@@ -5,7 +5,7 @@
         "filePath": "data/sprites/grassgoober.png",
         "w":16,
         "h":16,
-        "animations": {
+        "animations": { 
             "walk": {
                 "frames":4,
                 "frameRate": 8,
