@@ -1,0 +1,255 @@
+{
+    "grassgoober":{
+        "name":"Grass Goober",
+        "description":"A grass goober is a goober that lives in grassy areas. They cant jump because theyre plants but they are very happy lil goobers, and they dont like fire. Best friends of the brunk",
+        "filePath": "data/sprites/grassgoober.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "walk": {
+                "frames":4,
+                "frameRate": 8,
+                "row": 0
+            },
+            "attack": {
+                "frames":5,
+                "frameRate": 2,
+                "row": 1
+            },
+            "death": {
+                "frames":15,
+                "frameRate": 2,
+                "row": 2
+            }
+        }
+    },
+    "brunk":{
+        "name":"Brunk",
+        "description":"Brunk's are trees that have come alive. Most of the time, they are pretty chill, but when someone enters their territory or hurts their friends, they get angry and whip them. They are weak to fire. Best friend of the grass goober",
+        "filePath": "data/sprites/brunk.png",
+        "w":32,
+        "h":32,
+        "animations": {
+            "attack": {
+                "frames":8,
+                "frameRate": 4,
+                "row": 0
+            },
+            "idle": {
+                "frames":2,
+                "frameRate": 8,
+                "row": 1
+            },
+            "death": {
+                "frames":28,
+                "frameRate": 2,
+                "row": 2
+            }
+        }
+    },
+    "roboGoober":{
+        "name":"Robo Goober",
+        "description":"A robot mimicking a goober. Unlike the peaceful grass goober, it will charge at and procede to destroy anything in its line of sight.",
+        "filePath": "data/sprites/roboGoober.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "walk": {
+                "frames":3,
+                "frameRate": 8,
+                "row": 2
+            },
+            "attack": {
+                "frames":4,
+                "frameRate": 2,
+                "row": 1
+            },
+            "compute": {
+                "frames":4,
+                "frameRate": 8,
+                "row": 0
+            },
+            "death": {
+                "frames":10,
+                "frameRate": 2,
+                "row": 3
+            },
+            "off": {
+                "frames":1,
+                "frameRate": 0,
+                "row": 4
+            }
+        }
+    },
+    "wire":{
+        "name":"Wire",
+        "description":"An object. Chargy is able to travel through wires.",
+        "filePath": null
+    },
+    "oneway":{
+        "name":"One Way",
+        "description":"A block that can only be passed through in one direction.",
+        "filePath": "data/sprites/oneway.png",
+        "w":16,
+        "h":16
+    },
+    "oneway_locked":{
+        "name":"Locked One Way",
+        "description":"A oneway that is locked in place. Buttons do not affect it.",
+        "filePath": "data/sprites/oneway_locked.png",
+        "w":16,
+        "h":16
+    },
+    "button":{
+        "name":"Button",
+        "description":"A simple trigger. When pressed, changes states of some objects, for example reversing the direction of one way blocks.",
+        "filePath": "data/sprites/button.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "unpressed": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 0
+            },
+            "pressed": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 0
+            }
+        }
+    },
+    "gooberworld":{
+        "name":"Goober World",
+        "description":"Goober world. A planet that has existed for eons, and has had many different major civilizations rise and fall on it. Some of the civilizations were very technologically advanced, many of which had left this world for a better home, others were very primitive, and had either died or evolved into different forms. Orbits the Black Void, a black hole that will eventually consume it in the far future. Half of the planet is a giant forest, the other half is a giant factory, the most efficient factory in the universe, and the only one capable of using plasma as a power source without major consequences.",
+        "filePath": "data/sprites/gooberworld.png",
+        "w":96,
+        "h":96,
+        "animations": {
+            "static": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 0
+            }
+        }
+    },
+    "rainbowroads":{
+        "name":"Rainbow Roads",
+        "description":"A mysterious set of high energy streams throughout the universe",
+        "filePath": "data/sprites/large/rainbowRoads.png",
+        "w":876,
+        "h":181,
+        "animations": {
+            "static": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 0
+            }
+        }
+    },
+    "rocket":{
+        "name":"Rocket",
+        "description":"A rocket. Used to travel to different planets.",
+        "filePath": "data/sprites/large/rocket.png",
+        "w":64,
+        "h":64,
+        "animations": {
+            "static": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 2
+            },
+            "active": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 1
+            },
+            "takeoff": {
+                "frames":2,
+                "frameRate": 4,
+                "row": 0
+            }
+        }
+    },
+    "rocktobot":{
+        "name":"Rocktobot",
+        "description":"A robot octopus which shoots rocks at anything it can see",
+        "filePath": "data/sprites/rocktobot.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "idle": {
+                "frames":2,
+                "frameRate": 8,
+                "row": 0
+            },
+            "attack": {
+                "frames":4,
+                "frameRate": 8,
+                "row": 1
+            },
+            "death": {
+                "frames":10,
+                "frameRate": 2,
+                "row": 2
+            },
+            "off": {
+                "frames":1,
+                "frameRate": 0,
+                "row": 3
+            }
+        }
+    },
+    "spring":{
+        "name":"Spring",
+        "description":"A pad which launches chargy upward",
+        "filePath": "data/sprites/spring.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "idle": {
+                "frames":1,
+                "frameRate": 1,
+                "row": 0
+            },
+            "boing": {
+                "frames":4,
+                "frameRate": 8,
+                "row": 0
+            }
+        }
+    },
+    "spawn":{
+        "name":"Spawn",
+        "description":"Represnets the players spawn point.",
+        "filePath": "data/sprites/spawn.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "idle": {
+                "frames":6,
+                "frameRate": 5,
+                "row": 0
+            }
+        }
+    },
+    "tnt":{
+        "name":"tnt",
+        "description":"Solid at first. Little spark and kaboom",
+        "filePath": "data/sprites/tnt.png",
+        "w":16,
+        "h":16,
+        "animations": {
+            "idle": {
+                "frames":4,
+                "frameRate": 8,
+                "row": 0
+            },
+            "explode": {
+                "frames":8,
+                "frameRate": 8,
+                "row": 1
+            }
+        }
+    }
+}
